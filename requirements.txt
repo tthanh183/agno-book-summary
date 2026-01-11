@@ -1,0 +1,10 @@
+agno
+python-dotenv
+sqlalchemy  # Required for Agno Storage (SQLite)
+lancedb     # Required for Agno Knowledge Base (vector storage)
+openai      # Required for embeddings
+tantivy     # Required for LanceDB full text search
+pypdf       # Required for PDF file support
+pandas      # Required for Agno Knowledge Base operations
+aiofiles    # Required for async file operations
+pylance     # Required for LanceDB search operations
